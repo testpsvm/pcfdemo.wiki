@@ -1,9 +1,9 @@
-## Import the project
+### Import the project
 
 ***
 
-## Create the Cloud Foundry Target
+### Create the Cloud Foundry Target
 
 ***
 
-## Create / Update the manifest
+### Create / Update the manifest
