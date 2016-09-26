@@ -1,1 +1,1 @@
-Test
+CloudFoundry test application with Spring Tool Suite
